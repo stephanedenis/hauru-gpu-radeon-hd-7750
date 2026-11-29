@@ -2,7 +2,7 @@
 
 > **En une phrase.** La seule carte qui pilote les écrans : une Radeon HD 7750 fanless ou silencieuse, trois sorties actives, `amdgpu` et une configuration X qui exclut volontairement les Quadro.
 
-**Fiche autonome** : tout ce qui est nécessaire pour identifier, diagnostiquer, remplacer et remettre en service ce composant de **Hauru** sans Internet. Dernière vérification : **2026-11-28** — openSUSE Tumbleweed (snapshot 20260919), noyau `7.2.6-1-default`.
+**Fiche autonome** : tout ce qui est nécessaire pour identifier, diagnostiquer, remplacer et remettre en service ce composant de **Hauru** sans Internet. Dernière vérification : **2026-11-29** — openSUSE Tumbleweed (snapshot 20260919), noyau `7.2.6-1-default`.
 
 > ⚠️ C'est une carte **ancienne (2012)** dont le pilote Mesa peut tuer Xorg sur un `ring gfx timeout` : un écran qui revient au greeter ressemble à un redémarrage, mais le `Boot ID` ne change pas.
 >
@@ -158,7 +158,7 @@ Les fichiers listés ci-dessous sont versionnés dans [`references/`](references
 
 ## 9. Journal des interventions
 
-## 2026-11-28 — création de la fiche
+## 2026-11-29 — création de la fiche
 
 - `card1` = Radeon, `amdgpu` chargé, trois sorties actives.
 - Aucun `ring gfx timeout` dans le boot courant (à vérifier par le script de santé).
@@ -179,5 +179,5 @@ Les fichiers listés ci-dessous sont versionnés dans [`references/`](references
 > [`references/`](references/) avec leurs empreintes SHA-256 : si un lien
 > externe meurt, la copie locale reste la source de vérité.
 
-*Fiche générée le 2026-11-28 — toute modification manuelle doit être reportée dans
+*Fiche générée le 2026-11-29 — toute modification manuelle doit être reportée dans
 le générateur `scripts/hardware/cartes/` du dépôt parent.*
