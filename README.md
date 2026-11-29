@@ -42,12 +42,12 @@ La carte ne porte pas de connecteur d'alimentation PCIe. Son ventilateur est le 
 | **Architecture** | Cape Verde PRO, 28 nm, GCN 1.0 |
 | **Stream processors** | 512 |
 | **Texture / ROP** | 32 TMU / 16 ROP |
-| **Fréquence** | 800 MHz (référence) ; modèle HIS susceptible d'être overclocké |
-| **Mémoire** | 1 Go GDDR5, 128 bits, 72 Go/s |
+| **Fréquence** | 900 MHz (fiche AMD) ; 1125 MHz pour la GDDR5 (4,5 Gbps) |
+| **Mémoire** | 1 Go GDDR5, 128 bits, 72 Go/s (4,5 Gbps) |
 | **API** | DirectX 11.1, OpenGL 4.5, Vulkan 1.0 (Mesa RADV) |
 | **Décodage vidéo** | UVD 3 (H.264, VC-1, MPEG-2) ; pas d'AV1 |
 | **Sorties max** | 3 écrans simultanés sans MST ; 4 avec DisplayPort MST |
-| **TDP** | 55 W |
+| **Consommation** | **55 W indicatifs** (non documentés par AMD) ; alimentation recommandée 400 W |
 | **PCIe** | Gen3 ×16 (négocié 8 GT/s ×16) |
 
 ## 4. Pilotes, firmware et configuration
@@ -152,7 +152,7 @@ Les fichiers listés ci-dessous sont versionnés dans [`references/`](references
 | Référence | Usage | Fichier local |
 |---|---|---|
 | Spécifications AMD Radeon HD 7750 | sorties, fréquences, TDP | `amd-radeon-hd-7750-specs.pdf` |
-| Documentation noyau amdgpu | paramètres, debugfs, reset | `kernel-amdgpu-documentation.html` |
+| Notes noyau amdgpu | paramètres, reset, journal | `kernel-amdgpu-notes.md` |
 | Chantier Radeon 7750 du dépôt parent | topologie, DPM, vblank | `lien-equipment-hauru-radeon.md` |
 | Chantier blocage GPU 30–31/10 | coredumps, pistes | `lien-equipment-hauru-blocage.md` |
 
